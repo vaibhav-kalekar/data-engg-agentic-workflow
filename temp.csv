@@ -1,0 +1,2 @@
+ip_address,abuse_confidence_score,country_code,last_reported_at,country_name,continent,reported_date,reported_year,reported_month,reported_day,reported_hour,reported_weekday,label,risk_level,severity,time_zone_attack
+False,100,nl,2026-04-17 18:03:45+00:00,netherlands,europe,2026-04-17,2026,4,17,18,friday,malicious,critical,4,

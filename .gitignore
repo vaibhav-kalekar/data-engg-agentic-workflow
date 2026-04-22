@@ -1,0 +1,6 @@
+checkpoints.db
+checkpoints.db-shm
+checkpoints.db-wal
+data/cleaned_sales_data.csv
+data/dirty_sales_data.csv
+data/final_kaggle_cyber_dataset.csv

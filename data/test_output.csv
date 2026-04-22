@@ -1,0 +1,26 @@
+order_id,customer_name,email,age,country,purchase_date,product,quantity,unit_price,total_price,status
+1001,John Smith,john.smith@email.com,34,USA,2024-01-15,Laptop,1.0,999.99,999.99,completed
+1002,jane doe,JANE.DOE@EMAIL.COM,27,usa,01/20/2024,Mouse,3.0,25.0,75.0,Completed
+1003,Bob Johnson,,45,Canada,2024-01-22,Keyboard,2.0,79.99,159.98,completed
+1004,Alice Brown,alice.brown@email.com,-5,UK,2024-01-23,Monitor,1.0,349.99,349.99,COMPLETED
+1005,Charlie Wilson,charlie@email.com,31,Australia,2024-01-25,Laptop,0.0,999.99,0.0,pending
+1006,,,52,Germany,2024-01-28,Mouse,2.0,25.0,50.0,completed
+1007,David Lee,david.lee@email.com,29,USA,2024-01-30,Keyboard,1.0,79.99,79.99,cancelled
+1008,Eva Martinez,eva.martinez@email.com,999,Mexico,2024-02-01,Monitor,2.0,349.99,699.98,completed
+1009,Frank Thomas,frank@email.com,38,USA,2024/02/03,Headphones,1.0,149.99,149.99,completed
+1010,Grace Kim,grace.kim@email.com,33,South Korea,2024-02-05,Laptop,1.0,999.99,999.99,Pending
+1011,John Smith,john.smith@email.com,34,USA,2024-01-15,Laptop,1.0,999.99,999.99,completed
+1012,Henry Davis,henry@email.com,41,Canada,2024-02-08,Mouse,5.0,25.0,125.0,completed
+1013,Isabella Clark,isabella@email.com,26,UK,2024-02-10,Keyboard,1.0,79.99,79.99,completed
+1014,Jack White,jack.white@email.com,55,USA,2024-02-12,Monitor,,349.99,,completed
+1015,Karen Hall,karen@email.com,30,Australia,2024-02-14,Headphones,2.0,149.99,299.98,completed
+1016,Liam Young,liam@email.com,22,USA,2024-02-15,Laptop,1.0,999.99,999.99,PENDING
+1017,Mia Allen,mia.allen@email.com,37,Germany,2024-02-18,Mouse,3.0,25.0,75.0,completed
+1018,,missing_email,44,France,2024-02-20,Keyboard,2.0,79.99,159.98,completed
+1019,Noah Scott,noah@email.com,28,USA,2024-02-22,Monitor,1.0,349.99,349.99,completed
+1020,Olivia Harris,olivia@email.com,31,Canada,2024-02-25,Headphones,1.0,149.99,149.99,Completed
+1021,Peter Nelson,peter@email.com,200,UK,2024-02-28,Laptop,1.0,999.99,999.99,completed
+1022,Quinn Baker,quinn@email.com,35,USA,2024-03-01,Mouse,4.0,25.0,100.0,completed
+1023,Rachel Carter,rachel@email.com,29,Mexico,2024-03-03,Keyboard,1.0,79.99,79.99,cancelled
+1024,Sam Mitchell,sam@email.com,48,USA,2024-03-05,Monitor,2.0,349.99,699.98,completed
+1025,Tina Perez,tina@email.com,33,Australia,2024-03-08,Headphones,3.0,149.99,449.97,completed

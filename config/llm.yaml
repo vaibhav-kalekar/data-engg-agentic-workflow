@@ -1,0 +1,20 @@
+# LLM Configuration
+# Environment variables override these values:
+#   OLLAMA_MODEL - override reasoning/report model
+#   OLLAMA_CODE_MODEL - override code generation model  
+#   OLLAMA_BASE_URL - override Ollama server URL
+
+default_provider: ollama
+
+providers:
+  ollama:
+    base_url: http://localhost:11434
+    models:
+      default: llama3.2:latest
+      reasoning: llama3.2:latest
+      code: llama3.2:latest
+      report: llama3.2:latest
+    settings:
+      temperature: 0.0
+      num_ctx: 8192
+      keep_alive: 120

@@ -1,0 +1,20 @@
+# ── Core orchestration ─────────────────────────────────────────
+langgraph>=0.2.0
+langchain-core>=0.3.0
+langchain-ollama>=0.2.0        # Ollama LangChain integration
+
+# ── Ollama client (local LLM server) ───────────────────────────
+ollama>=0.3.0                  # Python client for Ollama REST API
+
+# ── Data processing ────────────────────────────────────────────
+polars>=1.0.0
+
+# ── Persistence / checkpointing (human-in-the-loop) ────────────
+langgraph-checkpoint-sqlite>=1.0.0   # SqliteSaver for HITL resumable runs
+
+# ── Utilities ──────────────────────────────────────────────────
+python-dotenv>=1.0.0
+tabulate>=0.9.0
+colorama>=0.4.6                # Coloured terminal output
+rich>=13.0.0                   # Rich terminal tables and panels
+pyyaml>=6.0.0                  # YAML configuration files
